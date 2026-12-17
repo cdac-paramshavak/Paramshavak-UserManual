@@ -246,6 +246,8 @@ Bash
 sudo repquota -u /home
 ```
 
+![ ](../image/disk-quota-list-img1.png)
+
 Check an individual user:
 
 Bash

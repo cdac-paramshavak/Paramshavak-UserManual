@@ -116,8 +116,12 @@ Enter the following information:
 | **Connection Type** | `SSH` |
 
 
+![](../image/putty01.jpg)
 
+<<<<<<< HEAD
 ![]("/image/putty01.jpg")
+=======
+>>>>>>> 924a618041625d80a196937d8ca2cffffcbd9f0a
 
 <p style="text-align: center;">Figure - PuTTY Configuration Dialog Box</p>
 
@@ -154,8 +158,8 @@ Press **Enter**.
 Enter the password associated with your PARAM SHAVAK account and press **Enter**.
 
 ```
+![](../image/putty02.jpg)
 
-<img src="/image/putty02.jpg" alt="alt">
 <p style="text-align: center;">Figure - PuTTY Terminal Window</p>
 
 
@@ -239,7 +243,8 @@ Install or run the appropriate version according to your organization's software
 #### Create an SSH Session
 
 * Launch **MobaXterm**.
-<img src="/image/Moba-01.png" alt="alt">
+![](../image/Moba-01.png)
+
 <p style="text-align: center;">Figure - MobaXterm Interface select New Session Or Local terminal </p>
 
 
@@ -248,8 +253,8 @@ Install or run the appropriate version according to your organization's software
 * Enter the PARAM SHAVAK server hostname or IP address.
 * Specify the SSH port.
 
+![](../image/Moba-02.png)
 
-<img src="/image/Moba-02.png" alt="alt">
 <p style="text-align: center;">Figure - MobaXterm New Session,proceed with terminal.</p>
 
 * Enter the PARAM SHAVAK username.
@@ -260,7 +265,8 @@ Install or run the appropriate version according to your organization's software
 
 Can also Use Local terminal directly for the connection :
 
-<img src="/image/Moba-03.png" alt="alt">
+![](../image/Moba-03.png)
+
 <p style="text-align: center;">Figure -MobaXterm Terminal SSH connect.</p>
 
 

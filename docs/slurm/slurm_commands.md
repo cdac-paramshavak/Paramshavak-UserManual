@@ -1,18 +1,26 @@
-# Slurm 
-The primary Slurm components are:
+# User commands (clients)
 
-* **`slurmctld`** – The central Slurm controller daemon that runs on the management or controller node. It manages jobs, partitions, node states, scheduling, and resource allocation.
-* **`slurmd`** – The Slurm compute-node daemon that runs on each compute node. It receives and executes jobs assigned by `slurmctld` and reports the node status back to the controller.
-* **Backup Controller** – An optional secondary `slurmctld` daemon can be configured to provide failover and improve controller availability.
+| Command | Category | What it does |
+|---|---|---|
+| `sbatch` | Submit | Submit a batch script to the queue. |
+| `srun` | Submit / launch | Run a command on allocated resources, or launch tasks inside a job. |
+| `salloc` | Submit | Get an allocation for interactive work. |
+| `squeue` | Query | Show jobs in the queue. |
+| `sinfo` | Query | Show partition and node state. |
+| `scontrol` | Query / admin | Detailed view and control of jobs, the node, partitions. |
+| `scancel` | Control | Cancel jobs. |
+| `sstat` | Query | Live statistics of a running job. |
+| `sacct` | Accounting | History of finished and running jobs. |
+| `sacctmgr` | Accounting admin | Manage clusters, accounts, users, QOS. |
+| `sreport` | Accounting | Usage reports. |
+| `sshare` | Accounting | Fair-share usage tree. |
+| `sprio` | Accounting | Priority factors of pending jobs. |
 
-The `slurmd` daemons communicate with the central `slurmctld` daemon and participate in the hierarchical communication structure used by Slurm. This architecture enables Slurm to efficiently manage jobs and resources across multiple compute nodes.
+---
 
 
-```
-Slurm command options are **case-sensitive**. Most Slurm commands also provide a brief summary of available options through the `--help` option.
-```
 
-## Common Slurm Commands
+Common Slurm Commands
 
 The following commands are commonly used by HPC users and administrators to submit jobs, monitor workloads, manage resources, and inspect cluster status.
 
@@ -26,18 +34,6 @@ The submitted script commonly contains one or more `srun` commands for launching
 
 ````bash
 sbatch
-````
-
-## `sbcast`
-
-`sbcast` transfers a file from the local disk of the submitting system to the local disks of the compute nodes allocated to a job.
-
-This can be useful for diskless environments or when transferring frequently accessed files locally can provide better performance than accessing them through a shared filesystem.
-
-**Command:**
-
-````bash
-sbcast
 ````
 
 ## `scancel`
@@ -82,17 +78,6 @@ It can be used to view node availability, partition status, node states, and res
 sinfo
 ````
 
-## `sprio`
-
-`sprio` displays detailed information about the factors that contribute to a job's scheduling priority.
-
-It is particularly useful for understanding why one pending job may be scheduled before another.
-
-**Command:**
-
-````bash
-sprio
-````
 
 ## `squeue`
 
@@ -141,23 +126,6 @@ It can be used to monitor resource consumption such as CPU and memory usage whil
 sstat
 ````
 
-## `strigger`
-
-`strigger` is used to configure and monitor Slurm event triggers.
-
-Triggers can be configured for events such as:
-
-* A compute node changing state
-* A node becoming unavailable
-* A job approaching its time limit
-* Other Slurm state changes
-
-**Command:**
-
-````bash
-strigger
-````
-
 ## `sview`
 
 `sview` provides a graphical user interface for viewing and, where permitted, modifying Slurm cluster state.
@@ -177,15 +145,6 @@ sview
 ````
 
 
-## `sacct`
-
-`sacct` displays accounting information for jobs and job steps. It can be used to view information about both active and completed jobs, including resource usage and job status.
-
-**Command:**
-
-````bash
-sacct
-````
 
 ## `salloc`
 
@@ -211,7 +170,7 @@ It can also be used to attach to or detach from a running job multiple times.
 sattach
 ````
 
-Slurm provides a comprehensive workload management and scheduling framework for HPC clusters, enabling users and administrators to efficiently manage compute resources, submit and monitor jobs, and control cluster workloads.
+
 
 For detailed information about Slurm commands, configuration, scheduling, job management, and administration, refer to the official Slurm documentation:
 
