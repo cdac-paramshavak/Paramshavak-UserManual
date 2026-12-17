@@ -252,13 +252,6 @@ The command `scontrol` provides even more detailed information about jobs and jo
 
 It will report more detailed information about nodes, partitions, jobs, job steps, and configuration.
 
-```bash
-$ scontrol show job <jobid>
-```
-
-!["scontrol command"](assets/img/Resource2.png){ loading=lazy }
-
-Figure: scontrol show job displays specific job information
 
 `scontrol update job <jobid>- set <new attribute value>`
 
