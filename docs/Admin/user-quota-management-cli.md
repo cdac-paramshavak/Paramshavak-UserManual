@@ -14,7 +14,7 @@
     
 - **Default hard limit:** 100 GiB
     
-- **Operating system:** PS-BOSS / RHEL / AlmaLinux  Linux compatible
+- **Operating system:**  PS-BOSS / RHEL / AlmaLinux  Linux compatible
     
 - **Execution context:** Administrative account with `sudo` privileges
     
