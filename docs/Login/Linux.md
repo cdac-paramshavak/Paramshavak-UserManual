@@ -67,12 +67,12 @@ The password is not displayed on the terminal while it is being entered. This is
 
 ## Other Available Connection Methods
 
-| Method | Purpose |
-|---|---|
-| PuTTY | Graphical SSH terminal |
+| Method             | Purpose                                |
+| ------------------ | -------------------------------------- |
+| PuTTY              | Graphical SSH terminal                 |
 | VS Code Remote SSH | Remote development and terminal access |
-| MobaXterm | SSH, X11 forwarding, and file transfer |
-| WSL | Linux environment with SSH access |
+| MobaXterm          | SSH, X11 forwarding, and file transfer |
+| WSL                | Linux environment with SSH access      |
 
 ## SSH Login from Windows Using PuTTY
 
@@ -118,6 +118,10 @@ Enter the following information:
 
 ![](../image/putty01.jpg)
 
+<<<<<<< HEAD
+![]("/image/putty01.jpg")
+=======
+>>>>>>> 924a618041625d80a196937d8ca2cffffcbd9f0a
 
 <p style="text-align: center;">Figure - PuTTY Configuration Dialog Box</p>
 
