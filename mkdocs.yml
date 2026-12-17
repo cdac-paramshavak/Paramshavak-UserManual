@@ -58,6 +58,10 @@ markdown_extensions:
 
 plugins:
   - search
+  - print-site:
+      add_table_of_contents: true
+      toc_title: "Table of Contents"
+      enumerate_headings: true
 
 nav:
 
@@ -87,7 +91,7 @@ nav:
       - Basic Linux Commands : applications/commands.md
       - HPC GUI : applications/hpcgui.md
       
-  - Slurm :
+  - Resource Management  :
       - Slurm  : slurm/slurm.md
       - Slurm Commands : slurm/slurm_commands.md
       - Slurmdbd And Accounting : slurm/slurmdbd_accounting.md
@@ -97,8 +101,7 @@ nav:
   - Remote Login:
       - Remote Access : Login/Linux.md
 
-#  - Reference:  
-  #    - Important Facts: reference.md
+
 
   - Help and Support:
       - Support : support/helpandsupport.md

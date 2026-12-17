@@ -3,7 +3,7 @@
 # Support  Person Incharge :
 
 
-AXL  Hardware Repair :
+AXL  System Hardware Support :
 
 | Name of the contact person AXL | Designation           | Mail ID              |
 | ------------------------------ | --------------------- | -------------------- |
@@ -14,7 +14,9 @@ AXL  Hardware Repair :
  
 
 
-CDAC
+CDAC Software/Application Support:
 
 Mail ID :
 [param-shavak2.0@cdac.in](mailto:param-shavak2.0@cdac.in)
+
+

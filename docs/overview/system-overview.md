@@ -16,7 +16,7 @@ To cater to different user needs, PARAM Shavak 2.0 is available in multiple vari
 - PARAM Shavak ML/DL
 - PARAM Shavak SHRISHTI
 
-## PARAM Shavak  System Specifications
+## PARAM Shavak 2.0 HPC System Specifications
 
 Following section provides technical details about the PARAM Shavak  System.
 
