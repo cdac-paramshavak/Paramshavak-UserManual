@@ -1,6 +1,8 @@
 
 # Server Power-On and Boot Procedure
 
+!!!tip "power on Demo Video Attached  at the end of the page"
+
 This section describes the correct procedure for powering on the server and starting the host system. The front panel includes **three status indicators and one power button** that provide information about the server's power and boot status.
 
 Follow the procedure below to ensure the server is powered on correctly and the host boot process starts successfully.
@@ -88,3 +90,16 @@ Allow the boot process to complete without interrupting power to the server.
 
 !!! success "Server Power-On Complete"  
 The server is successfully powered on when the host boot process progresses through **BIOS → GRUB → Operating System** and the operating system is fully booted.
+
+
+---
+## Video Demo
+
+!!! tip "Video Reference"  
+For a complete visual demonstration of the startup and shutdown procedures, **watch the video below for the full step-by-step power-on and power-off process**. The video demonstrates the correct method for connecting the power supply, safely powering up the all-in-one server system, and executing a proper shutdown to protect both the hardware and the attached monitor.
+
+
+
+<video controls width="100%">
+    <source src="../../image/param_shavak_demo-video.mp4" type="video/mp4">
+</video>
